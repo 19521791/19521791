@@ -5,7 +5,7 @@
 
 ## 🚀 About Me
 
-**`Backend Developer`** `Dak Lak, Vietnam`
+**`Freelance Designer - Creative Developer`** `Dak Lak, Vietnam`
 
 📫 **Contact:** [toannguyenvan145@gmail.com](mailto:toannguyenvan145@gmail.com)  
 🎯 **Learning:** Ruby on Rails • Node.js  
